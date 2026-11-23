@@ -1,7 +1,8 @@
 fileFormatVersion: 2
-guid: 1f88a49d5354452438f3f785dfa7f135
-TextScriptImporter:
+guid: 47dec5f42a279ca48a2243c24c7161ed
+NativeFormatImporter:
   externalObjects: {}
+  mainObjectFileID: 11400000
   userData: 
   assetBundleName: 
   assetBundleVariant: 
